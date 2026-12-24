@@ -1,0 +1,18 @@
+# OS / IDE
+.DS_Store
+.idea/
+*.iml
+.vscode/
+# C / C++ / CMake
+**/build/
+**/cmake-build-*/
+*.o
+*.out
+*.so
+*.dylib
+*.dll
+*.exe
+# Java
+*.class
+*.jar
+**/target/
